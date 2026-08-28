@@ -71,6 +71,9 @@ body {
   line-height: 1.3;
   letter-spacing: 0.01em;
   margin: 0 0 var(--space-xl);
+  /* 和文の見出しは文節で折り返す（「で｜す。」のような途中割れを防ぐ）。
+     keep-all で通常は句読点・スペースのみで改行し、溢れる場合だけ anywhere が緊急改行する */
+  word-break: keep-all;
   overflow-wrap: anywhere;
   min-width: 0;
 }
